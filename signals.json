@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T07:13:31+00:00",
+  "updatedAt": "2026-12-21T16:55:03+00:00",
   "sources": {
     "Binance": {
       "ok": true,
-      "count": 19
+      "count": 24
     },
     "Binance TR": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "Gate.io": {
       "ok": true,
-      "count": 4
+      "count": 6
     },
     "CoinMarketCap": {
       "ok": true,
@@ -22,39 +22,19 @@
   "signals": [
     {
       "exchange": "Binance",
-      "symbol": "ZKUSDT",
-      "baseAsset": "ZK",
-      "quoteAsset": "USDT",
-      "price": 0.00671,
-      "change24h": 9.28,
-      "volume24hUsd": 3155722,
-      "volumeRatio": 10.87,
-      "status": "Koşullu kırılım adayı",
-      "reason": "Saatlik mum kırılımı ve hacim artışı; AL garantisi değildir",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "ZKsync",
-        "marketCapUsd": 78424942.94779849,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      },
-      "alertType": "AL"
-    },
-    {
-      "exchange": "Binance",
       "symbol": "PEPEUSDT",
       "baseAsset": "PEPE",
       "quoteAsset": "USDT",
-      "price": 4e-06,
-      "change24h": -2.68,
-      "volume24hUsd": 15919772,
-      "volumeRatio": 0.65,
+      "price": 3.9e-06,
+      "change24h": -4.18,
+      "volume24hUsd": 14153863,
+      "volumeRatio": 2.16,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
         "name": "Pepe",
-        "marketCapUsd": 1654788530.612608,
+        "marketCapUsd": 1615123144.6690702,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -64,16 +44,52 @@
       "symbol": "PUMPUSDT",
       "baseAsset": "PUMP",
       "quoteAsset": "USDT",
-      "price": 0.002785,
-      "change24h": -2.76,
-      "volume24hUsd": 5474391,
-      "volumeRatio": 0.71,
+      "price": 0.002648,
+      "change24h": -6.83,
+      "volume24hUsd": 6408666,
+      "volumeRatio": 4.23,
+      "status": "Düşüş riski uyarısı",
+      "reason": "Saatlik mum aşağı kırıldı ve hacim arttı; SAT emri değildir",
+      "priceSource": "Binance",
+      "cmc": {
+        "match": "ambiguous_symbol"
+      },
+      "alertType": "SAT"
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "ZKUSDT",
+      "baseAsset": "ZK",
+      "quoteAsset": "USDT",
+      "price": 0.006,
+      "change24h": -1.32,
+      "volume24hUsd": 5794045,
+      "volumeRatio": 0.05,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "Pump.fun",
-        "marketCapUsd": 1257553358.3148828,
+        "name": "ZKsync",
+        "marketCapUsd": 69698275.91494583,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "HUMAUSDT",
+      "baseAsset": "HUMA",
+      "quoteAsset": "USDT",
+      "price": 0.00515,
+      "change24h": 7.07,
+      "volume24hUsd": 5445668,
+      "volumeRatio": 1.07,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Huma Finance",
+        "marketCapUsd": 21109415.3122207,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -83,35 +99,16 @@
       "symbol": "PEPEUSDT",
       "baseAsset": "PEPE",
       "quoteAsset": "USDT",
-      "price": 4e-06,
-      "change24h": -2.58,
-      "volume24hUsd": 5457536,
+      "price": 3.901e-06,
+      "change24h": -3.98,
+      "volume24hUsd": 5327002,
       "volumeRatio": null,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Gate.io",
       "cmc": {
         "name": "Pepe",
-        "marketCapUsd": 1654788530.612608,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "CKBUSDT",
-      "baseAsset": "CKB",
-      "quoteAsset": "USDT",
-      "price": 0.001417,
-      "change24h": 0.28,
-      "volume24hUsd": 3640759,
-      "volumeRatio": 0.75,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "Nervos Network",
-        "marketCapUsd": 70892190.34411304,
+        "marketCapUsd": 1615123144.6690702,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -121,16 +118,35 @@
       "symbol": "WUSDT",
       "baseAsset": "W",
       "quoteAsset": "USDT",
-      "price": 0.0062,
-      "change24h": -4.93,
-      "volume24hUsd": 3618687,
+      "price": 0.00612,
+      "change24h": -4.12,
+      "volume24hUsd": 4248503,
       "volumeRatio": null,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Gate.io",
       "cmc": {
         "name": "Wormhole",
-        "marketCapUsd": 43072837.82927403,
+        "marketCapUsd": 42496553.97890025,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Gate.io",
+      "symbol": "AKEUSDT",
+      "baseAsset": "AKE",
+      "quoteAsset": "USDT",
+      "price": 0.0004042,
+      "change24h": 0.42,
+      "volume24hUsd": 3430404,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Gate.io",
+      "cmc": {
+        "name": "AKEDO",
+        "marketCapUsd": 9191311.53061138,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -140,92 +156,16 @@
       "symbol": "BLURUSDT",
       "baseAsset": "BLUR",
       "quoteAsset": "USDT",
-      "price": 0.00286,
-      "change24h": 1.06,
-      "volume24hUsd": 2559425,
-      "volumeRatio": 2.57,
+      "price": 0.00274,
+      "change24h": -2.14,
+      "volume24hUsd": 3062681,
+      "volumeRatio": 0.16,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
         "name": "Blur",
-        "marketCapUsd": 8406601.800476551,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "RAREUSDT",
-      "baseAsset": "RARE",
-      "quoteAsset": "USDT",
-      "price": 0.00952,
-      "change24h": 4.04,
-      "volume24hUsd": 2499206,
-      "volumeRatio": 1.62,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "SuperRare",
-        "marketCapUsd": 7814911.886923261,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "VETUSDT",
-      "baseAsset": "VET",
-      "quoteAsset": "USDT",
-      "price": 0.004551,
-      "change24h": 1.54,
-      "volume24hUsd": 2298581,
-      "volumeRatio": 1.15,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "VeChain",
-        "marketCapUsd": 390725181.7381544,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "LUNCUSDT",
-      "baseAsset": "LUNC",
-      "quoteAsset": "USDT",
-      "price": 3.664e-05,
-      "change24h": -2.29,
-      "volume24hUsd": 2107082,
-      "volumeRatio": 0.27,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "Terra Classic",
-        "marketCapUsd": 202977976.7025618,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "ZILUSDT",
-      "baseAsset": "ZIL",
-      "quoteAsset": "USDT",
-      "price": 0.000865,
-      "change24h": -2.81,
-      "volume24hUsd": 2096455,
-      "volumeRatio": 0.25,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "Zilliqa",
-        "marketCapUsd": 17864339.142577875,
+        "marketCapUsd": 8095626.102939402,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -235,54 +175,32 @@
       "symbol": "PUMPUSDT",
       "baseAsset": "PUMP",
       "quoteAsset": "USDT",
-      "price": 0.002783,
-      "change24h": -2.79,
-      "volume24hUsd": 1886538,
+      "price": 0.002648,
+      "change24h": -6.82,
+      "volume24hUsd": 2981879,
       "volumeRatio": null,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Gate.io",
       "cmc": {
-        "name": "Pump.fun",
-        "marketCapUsd": 1257553358.3148828,
-        "rank": null,
-        "match": "symbol_only_unverified"
+        "match": "ambiguous_symbol"
       }
     },
     {
       "exchange": "Binance",
-      "symbol": "NOTUSDT",
-      "baseAsset": "NOT",
+      "symbol": "RAREUSDT",
+      "baseAsset": "RARE",
       "quoteAsset": "USDT",
-      "price": 0.000284,
-      "change24h": -3.73,
-      "volume24hUsd": 1849714,
-      "volumeRatio": 1.6,
+      "price": 0.00895,
+      "change24h": -1.54,
+      "volume24hUsd": 2922242,
+      "volumeRatio": 0.2,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "Notcoin",
-        "marketCapUsd": 28318653.727486894,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "MONUSDT",
-      "baseAsset": "MON",
-      "quoteAsset": "USDT",
-      "price": 0.00802,
-      "change24h": -4.34,
-      "volume24hUsd": 1715773,
-      "volumeRatio": 0.75,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "Monad",
-        "marketCapUsd": 207890603.81321377,
+        "name": "SuperRare",
+        "marketCapUsd": 7375277.205454562,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -292,111 +210,130 @@
       "symbol": "SHIBUSDT",
       "baseAsset": "SHIB",
       "quoteAsset": "USDT",
-      "price": 3.18e-06,
-      "change24h": -1.85,
-      "volume24hUsd": 1623044,
-      "volumeRatio": 0.26,
+      "price": 3.09e-06,
+      "change24h": -3.13,
+      "volume24hUsd": 2788614,
+      "volumeRatio": 0.37,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
         "name": "Shiba Inu",
-        "marketCapUsd": 1871192238.5770016,
+        "marketCapUsd": 1828016400.908639,
         "rank": null,
         "match": "symbol_only_unverified"
       }
     },
     {
       "exchange": "Binance",
-      "symbol": "PENGUUSDT",
-      "baseAsset": "PENGU",
+      "symbol": "CKBUSDT",
+      "baseAsset": "CKB",
       "quoteAsset": "USDT",
-      "price": 0.003285,
-      "change24h": -2.52,
-      "volume24hUsd": 1377164,
-      "volumeRatio": 0.5,
+      "price": 0.001267,
+      "change24h": -10.4,
+      "volume24hUsd": 2726407,
+      "volumeRatio": 0.3,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "Pudgy Penguins",
-        "marketCapUsd": 206429274.99297252,
+        "name": "Nervos Network",
+        "marketCapUsd": 63403146.35666621,
         "rank": null,
         "match": "symbol_only_unverified"
       }
     },
     {
       "exchange": "Binance",
-      "symbol": "BIGTIMEUSDT",
-      "baseAsset": "BIGTIME",
+      "symbol": "NOTUSDT",
+      "baseAsset": "NOT",
       "quoteAsset": "USDT",
-      "price": 0.00458,
-      "change24h": 12.26,
-      "volume24hUsd": 1358247,
-      "volumeRatio": 5.72,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "Big Time",
-        "marketCapUsd": 14324217.52455214,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "WOOUSDT",
-      "baseAsset": "WOO",
-      "quoteAsset": "USDT",
-      "price": 0.00889,
-      "change24h": 1.14,
-      "volume24hUsd": 1321650,
-      "volumeRatio": 0.29,
-      "status": "İzleme listesi",
-      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Binance",
-      "cmc": {
-        "name": "WOO",
-        "marketCapUsd": 16743552.692123653,
-        "rank": null,
-        "match": "symbol_only_unverified"
-      }
-    },
-    {
-      "exchange": "Binance",
-      "symbol": "WLFIUSDT",
-      "baseAsset": "WLFI",
-      "quoteAsset": "USDT",
-      "price": 0.0067,
+      "price": 0.000275,
       "change24h": 0.0,
-      "volume24hUsd": 1228324,
-      "volumeRatio": 0.24,
+      "volume24hUsd": 2331977,
+      "volumeRatio": 0.57,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "World Liberty Financial",
-        "marketCapUsd": 177225235.20198494,
+        "name": "Notcoin",
+        "marketCapUsd": 27299466.757491753,
         "rank": null,
         "match": "symbol_only_unverified"
       }
     },
     {
       "exchange": "Binance",
-      "symbol": "BONKUSDT",
-      "baseAsset": "BONK",
+      "symbol": "MANTRAUSDT",
+      "baseAsset": "MANTRA",
       "quoteAsset": "USDT",
-      "price": 1.99e-06,
-      "change24h": -1.97,
-      "volume24hUsd": 1185014,
-      "volumeRatio": 0.44,
+      "price": 0.00136,
+      "change24h": 10.57,
+      "volume24hUsd": 2219212,
+      "volumeRatio": 3.28,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "Bonk",
-        "marketCapUsd": 174397298.56964064,
+        "name": "MANTRA",
+        "marketCapUsd": 9438138.435584424,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "FOGOUSDT",
+      "baseAsset": "FOGO",
+      "quoteAsset": "USDT",
+      "price": 0.00133,
+      "change24h": 14.65,
+      "volume24hUsd": 1937969,
+      "volumeRatio": 1.32,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Fogo",
+        "marketCapUsd": 7318132.737383272,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "VETUSDT",
+      "baseAsset": "VET",
+      "quoteAsset": "USDT",
+      "price": 0.00434,
+      "change24h": -6.79,
+      "volume24hUsd": 1711614,
+      "volumeRatio": 0.33,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "VeChain",
+        "marketCapUsd": 373264710.04507214,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "MONUSDT",
+      "baseAsset": "MON",
+      "quoteAsset": "USDT",
+      "price": 0.007659,
+      "change24h": -7.78,
+      "volume24hUsd": 1696261,
+      "volumeRatio": 1.02,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Monad",
+        "marketCapUsd": 199002534.6881388,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -406,49 +343,234 @@
       "symbol": "BEAMXUSDT",
       "baseAsset": "BEAMX",
       "quoteAsset": "USDT",
-      "price": 0.003432,
-      "change24h": -1.97,
-      "volume24hUsd": 1161136,
-      "volumeRatio": 1.2,
+      "price": 0.003499,
+      "change24h": 0.09,
+      "volume24hUsd": 1642369,
+      "volumeRatio": 1.87,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": null
     },
     {
-      "exchange": "Gate.io",
-      "symbol": "BLESSUSDT",
-      "baseAsset": "BLESS",
+      "exchange": "Binance",
+      "symbol": "BIGTIMEUSDT",
+      "baseAsset": "BIGTIME",
       "quoteAsset": "USDT",
-      "price": 0.009224,
-      "change24h": 0.46,
-      "volume24hUsd": 1146438,
-      "volumeRatio": null,
+      "price": 0.004,
+      "change24h": -1.48,
+      "volume24hUsd": 1631475,
+      "volumeRatio": 0.17,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
-      "priceSource": "Gate.io",
+      "priceSource": "Binance",
       "cmc": {
-        "name": "Bless",
-        "marketCapUsd": 24612661.98984632,
+        "name": "Big Time",
+        "marketCapUsd": 12540889.448637174,
         "rank": null,
         "match": "symbol_only_unverified"
       }
     },
     {
       "exchange": "Binance",
-      "symbol": "GALAUSDT",
-      "baseAsset": "GALA",
+      "symbol": "SAHARAUSDT",
+      "baseAsset": "SAHARA",
       "quoteAsset": "USDT",
-      "price": 0.000916,
-      "change24h": -6.53,
-      "volume24hUsd": 1136770,
+      "price": 0.00379,
+      "change24h": 2.16,
+      "volume24hUsd": 1498054,
+      "volumeRatio": 0.64,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Sahara AI",
+        "marketCapUsd": 16971332.580372732,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Gate.io",
+      "symbol": "ELIZAOSUSDT",
+      "baseAsset": "ELIZAOS",
+      "quoteAsset": "USDT",
+      "price": 0.00020438,
+      "change24h": 6.42,
+      "volume24hUsd": 1420013,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Gate.io",
+      "cmc": {
+        "name": "elizaOS",
+        "marketCapUsd": 2248209.8369903965,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "LUNCUSDT",
+      "baseAsset": "LUNC",
+      "quoteAsset": "USDT",
+      "price": 3.616e-05,
+      "change24h": -7.02,
+      "volume24hUsd": 1348695,
+      "volumeRatio": 0.77,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Terra Classic",
+        "marketCapUsd": 199818265.19378206,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Gate.io",
+      "symbol": "BLESSUSDT",
+      "baseAsset": "BLESS",
+      "quoteAsset": "USDT",
+      "price": 0.009158,
+      "change24h": -5.04,
+      "volume24hUsd": 1269114,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Gate.io",
+      "cmc": {
+        "name": "Bless",
+        "marketCapUsd": 24498796.206956677,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "BTTCUSDT",
+      "baseAsset": "BTTC",
+      "quoteAsset": "USDT",
+      "price": 4e-07,
+      "change24h": 5.26,
+      "volume24hUsd": 1266235,
+      "volumeRatio": 3.99,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": null
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "PLUMEUSDT",
+      "baseAsset": "PLUME",
+      "quoteAsset": "USDT",
+      "price": 0.00752,
+      "change24h": -7.39,
+      "volume24hUsd": 1228744,
       "volumeRatio": null,
       "status": "İzleme listesi",
       "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
       "priceSource": "Binance",
       "cmc": {
-        "name": "Gala",
-        "marketCapUsd": 47647630.535191186,
+        "name": "Plume",
+        "marketCapUsd": 54445628.83937803,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "PENGUUSDT",
+      "baseAsset": "PENGU",
+      "quoteAsset": "USDT",
+      "price": 0.003162,
+      "change24h": -4.59,
+      "volume24hUsd": 1217242,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Pudgy Penguins",
+        "marketCapUsd": 198810915.82009602,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "ARPAUSDT",
+      "baseAsset": "ARPA",
+      "quoteAsset": "USDT",
+      "price": 0.00669,
+      "change24h": -0.89,
+      "volume24hUsd": 1173902,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "ARPA",
+        "marketCapUsd": 10812447.358449658,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "WLFIUSDT",
+      "baseAsset": "WLFI",
+      "quoteAsset": "USDT",
+      "price": 0.0063,
+      "change24h": -7.35,
+      "volume24hUsd": 1080240,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "World Liberty Financial",
+        "marketCapUsd": 167509071.17044738,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "ZILUSDT",
+      "baseAsset": "ZIL",
+      "quoteAsset": "USDT",
+      "price": 0.000849,
+      "change24h": -6.7,
+      "volume24hUsd": 1048896,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Zilliqa",
+        "marketCapUsd": 17527587.079064332,
+        "rank": null,
+        "match": "symbol_only_unverified"
+      }
+    },
+    {
+      "exchange": "Binance",
+      "symbol": "LINEAUSDT",
+      "baseAsset": "LINEA",
+      "quoteAsset": "USDT",
+      "price": 0.001622,
+      "change24h": -5.2,
+      "volume24hUsd": 1045707,
+      "volumeRatio": null,
+      "status": "İzleme listesi",
+      "reason": "Borsa verisi; koşullu teknik kırılım henüz doğrulanmadı",
+      "priceSource": "Binance",
+      "cmc": {
+        "name": "Linea",
+        "marketCapUsd": 35958938.209044635,
         "rank": null,
         "match": "symbol_only_unverified"
       }
@@ -456,5 +578,5 @@
   ],
   "disclaimer": "İzleme listesi yatırım tavsiyesi değildir. CoinMarketCap sembol eşleşmesi kimlik doğrulaması sayılmaz.",
   "scanIntervalMinutes": 10,
-  "totalCandidates": 23
+  "totalCandidates": 30
 }
